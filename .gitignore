@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+data/
+benchmarking_models.ipynb 
+#Remove above later

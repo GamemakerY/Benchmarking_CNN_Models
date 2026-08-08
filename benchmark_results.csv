@@ -1,0 +1,4 @@
+,ShuffleNetV2,MobileNetV3,GhostNet
+Accuracy (%),83.47,85.70,85.52
+MACs (K),797.47,2216.31,5634.61
+Parameters (K),389.54,1565.74,3961.43
