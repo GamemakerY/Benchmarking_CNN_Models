@@ -11,4 +11,5 @@ wheels/
 
 data/
 benchmarking_models.ipynb 
+custom_emnist/
 #Remove above later
