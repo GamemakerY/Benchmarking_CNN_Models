@@ -2,7 +2,8 @@
 
 A simple project comparing CNN architectures trained from scratch on the **EMNIST** dataset.
 
-The goal was to objectively compare performance and computational efficiency across models with similar accuracy. The top performer ended up being a fine-tuned transfer learning architecture I previously used in a hackathon (ShuffleNetV2) , which proved to be the most efficient for this task despite maintaining similar accuracy as others.
+The goal was to objectively compare performance and efficiency across models with similar accuracy. 
+The top performer ended up being a fine-tuned transfer learning architecture I previously used in a hackathon (ShuffleNetV2).
 
 ---
 
@@ -15,7 +16,7 @@ The goal was to objectively compare performance and computational efficiency acr
 
 ## Repository Overview
 
-- `training_models.ipynb` – Loads models, modifies the layers and fine-tunes them on EMNIST.
+- `training_models.ipynb` – Loads the models, modifies the layers and fine-tunes them on EMNIST (Not needed to run the main one).
 - `benchmarking_models.ipynb` – Main script to test efficiency and outputs the results in a .csv file.
 - `benchmark_results.csv` – A sample results .csv file.
 - `models/` & `custom_emnist/` – The trained models.
@@ -28,7 +29,7 @@ Otherwise, you can test it on [Kaggle](https://www.kaggle.com/code/meisyguy/benc
 
 ---
 
-## 📈 Benchmark Results
+## Benchmark Results
 
 Below is a summary of the evaluation metrics in one of the runs:
 
